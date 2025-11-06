@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Enter the Code — Time Bomb Game</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body data-secret="DEKERS2025">
+  <main class="wrap">
+    <h1>Unlock the Prize</h1>
+
+    <div class="panel">
+      <div class="bomb-wrap" id="bombWrap" aria-hidden="true">
+        <div class="bomb" id="bomb">💣</div>
+        <div class="countdown" id="countdown">—</div>
+      </div>
+
+      <form id="codeForm" class="code-form" autocomplete="off">
+        <label for="codeInput">Enter the code</label>
+        <input id="codeInput" name="code" placeholder="Type code here" required />
+        <div class="actions">
+          <button type="submit" id="submitBtn">Submit</button>
+          <button type="button" id="resetBtn" class="secondary">Reset</button>
+        </div>
+      </form>
+
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+    </div>
+
+    <footer>
+      <small>Scan the QR to open this page on phones. Host on GitHub Pages or your web host.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
